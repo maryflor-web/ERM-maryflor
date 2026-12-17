@@ -4,6 +4,7 @@
   --ink: #16213a; --mut: #6b7385; --bad: #b3363f; --ok: #2a7d58;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 "Nunito Sans", system-ui, sans-serif; font-variant-numeric: tabular-nums; }
 .serif { font-family: "Cormorant Garamond", Georgia, serif; }
 
@@ -89,6 +90,18 @@ details[open] summary { margin-bottom: 12px; }
 .md .actions { justify-content: flex-end; }
 .toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 30; max-width: 90vw; }
 .toast button { background: none; color: var(--gold); padding: 0 0 0 14px; font-weight: 700; }
+
+/* ----- Buscadores ----- */
+.search { display: flex; gap: 8px; margin-bottom: 12px; }
+.search input { flex: 1; }
+
+/* ----- Arqueo de caja ----- */
+.arqueo { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: 8px; }
+
+/* ----- Filas de pandero por producto ----- */
+.pan-item { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.pan-item:first-child { padding-top: 4px; }
+.pan-item:last-child { border-bottom: 0; padding-bottom: 0; }
 
 /* ----- Móvil ----- */
 @media (max-width: 859px) {
